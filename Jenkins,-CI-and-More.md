@@ -9,8 +9,7 @@ Jenkins currently builds and tests all of the branches and commits. This will be
 
 Jenkins integrates well with GitHub and provides 2 extra verification checks when creating a PR and merging.
 
-continuous-integration/jenkins/branch
-continuous-integration/jenkins/pr-merge
+![jenkins ci check message](https://i.imgur.com/a8AAvPM.png)
 
 If any of these fail, the PR should not be merged.
 
