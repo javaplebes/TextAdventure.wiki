@@ -14,6 +14,6 @@ Jenkins integrates well with GitHub and provides 2 extra verification checks whe
 If any of these fail, the PR should not be merged.
 
 ## Deployment
-The deployment is currently being worked on. This will involve in building the project in jenkins and packaging to deploy to a specified server (DEV, UAT, PROD).
+The deployment is currently being worked on. This will involve in building the project in jenkins and packaging to deploy to a specified server (DEV, PREPROD, PROD).
 
 This is will all be done via a simple bash script which has secrets hidden in the environment rather than a file.
